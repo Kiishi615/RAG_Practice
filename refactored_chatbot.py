@@ -16,10 +16,10 @@ def load_config():
             
         except FileNotFoundError:
             print("WARNING: 'config.json' not found. Using an empty config.")
-            config = {} # Use an empty dict as a safe fallback
+            config = {} 
         except json.JSONDecodeError:
             print("WARNING: 'config.json' is corrupted. Using an empty config.")
-            config = {} # Also a safe fallback
+            config = {} 
         return config
 def setup_api():
     load_dotenv()
@@ -86,6 +86,7 @@ if __name__=="__main__":
     config=load_config()
 
     main()
+
 
 
 
